@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "package": "@wppconnect/wa-js",
   "channel": "latest",
-  "version": "4.8.5",
-  "source": "https://registry.npmjs.org/@wppconnect/wa-js/-/wa-js-4.8.5.tgz",
-  "integrity": "sha512-donWclArStdlreJGo0fbtlILwBeI9H7PIwFBsa//g9zh1KIn/rUQuHQPYW9aghorkQVSevn69imrFjprLUOmGg==",
+  "version": "4.8.6",
+  "source": "https://registry.npmjs.org/@wppconnect/wa-js/-/wa-js-4.8.6.tgz",
+  "integrity": "sha512-A9DVHdUPBjt+2jdvmeL2Svc4hivZ7pbCtOmWLhINLya+Z4PGipKtcJX3eI9Mja9kq/G7oaYtNRMxvayIGkxz9g==",
   "artifact": "dist/wppconnect-wa.js",
-  "sha256": "52055572c663e873c180b01de2c6cfb137cf29aca51109c2e573a2c0fe5cf442",
-  "publishedAt": "2026-11-26T15:09:49.233Z"
+  "sha256": "7083613c1b5da452b13952ab9a3ca2479a737e447f3348d5e801326f890c42db",
+  "publishedAt": "2026-12-02T08:57:59.893Z"
 }
